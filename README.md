@@ -28,3 +28,7 @@ Apex reads and writes Shahkar Prep's `question_flags` and `feedback` tables with
 - Reports on the same question move together, as in Shahkar Prep's own flags queue.
 - Finishing a flag notifies the students who reported it. Comments stay inside Apex; only "Answer the student" is sent.
 - Done means "resolved" only. Fixing the question and re-scoring attempts still happen in Shahkar Prep.
+
+## Host on Netlify
+
+[netlify.toml](netlify.toml) holds the build settings. In Netlify, add every variable from `.env.example` under **Project configuration > Environment variables**, with `APP_URL` set to the site's own address (no trailing slash). Then redeploy: changed variables only apply to new deploys.

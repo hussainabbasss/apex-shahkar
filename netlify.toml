@@ -1,0 +1,10 @@
+# Runs Apex as a Next.js server app. These values override the build settings in Netlify's dashboard.
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
